@@ -5,7 +5,7 @@ import { Menu, X } from "lucide-react";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
-const links = [["/galeries", "Galeries"], ["/a-propos", "À propos"], ["/avis", "Avis"], ["/contact", "Contact"]];
+const links = [["/galeries", "Galeries"], ["/a-propos", "À propos"], ["/contact", "Contact"]];
 export function SiteHeader() {
   const [open, setOpen] = useState(false); const pathname = usePathname();
   useEffect(() => setOpen(false), [pathname]);

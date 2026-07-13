@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Cormorant_Garamond, Manrope } from "next/font/google";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
-import { Analytics } from "@/components/analytics";
 import { siteUrl } from "@/lib/env";
 import "./globals.css";
 
@@ -16,5 +15,5 @@ export const metadata: Metadata = {
 };
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   const schema = { "@context": "https://schema.org", "@type": "Photographer", name: "Jérémy Paquot Photographie", url: siteUrl, areaServed: "Côte-d’Or, Bourgogne, France", sameAs: ["https://instagram.com/_jeremypqt"] };
-  return <html lang="fr" className={`${sans.variable} ${serif.variable}`}><body className="font-sans"><SiteHeader /><main className="min-h-screen pt-[var(--header)]">{children}</main><SiteFooter /><Analytics /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} /></body></html>;
+  return <html lang="fr" className={`${sans.variable} ${serif.variable}`}><body className="font-sans"><SiteHeader /><main className="min-h-screen pt-[var(--header)]">{children}</main><SiteFooter /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} /></body></html>;
 }

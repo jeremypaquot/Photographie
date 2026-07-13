@@ -1,6 +1,0 @@
-import { NextResponse } from "next/server";
-import { z } from "zod";
-import { createServiceClient } from "@/lib/supabase/admin";
-import { rateLimit } from "@/lib/security";
-const schema = z.object({ name: z.string().trim().min(2).max(80), rating: z.coerce.number().int().min(1).max(5), comment: z.string().trim().min(3).max(1000), website: z.string().max(0).optional().default("") });
-export async function POST(request: Request) { try { const input = schema.parse(await request.json()); if (!(await rateLimit("review", 2, 60))) return NextResponse.json({ error: "Trop d’avis envoyés. Réessayez plus tard." }, { status: 429 }); const db = createServiceClient(); if (!db) return NextResponse.json({ error: "Le service d’avis n’est pas encore configuré." }, { status: 503 }); const { data, error } = await db.from("reviews").insert({ name: input.name, rating: input.rating, comment: input.comment }).select("id,name,rating,comment,created_at").single(); if (error) throw error; return NextResponse.json({ review: data }); } catch (error) { if (error instanceof z.ZodError) return NextResponse.json({ error: "Avis incomplet ou invalide." }, { status: 400 }); console.error(error); return NextResponse.json({ error: "Publication impossible." }, { status: 500 }); } }

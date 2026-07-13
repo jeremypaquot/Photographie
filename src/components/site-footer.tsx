@@ -10,7 +10,7 @@ export function SiteFooter() {
         <a href="https://instagram.com/_jeremypqt" target="_blank" rel="noreferrer" aria-label="Instagram"><Instagram size={19} /></a>
         {youtube && <a href={youtube} target="_blank" rel="noreferrer" aria-label="YouTube"><Youtube size={21} /></a>}
       </div>
-      <div className="flex flex-wrap gap-x-5 gap-y-2 text-xs text-black/55 md:justify-end"><Link href="/mentions-legales">Mentions légales</Link><Link href="/confidentialite">Confidentialité</Link><Link href="/admin">Administration</Link></div>
+      <div className="flex flex-wrap gap-x-5 gap-y-2 text-xs text-black/55 md:justify-end"><Link href="/mentions-legales">Mentions légales</Link><Link href="/confidentialite">Confidentialité</Link></div>
     </div>
   </footer>;
 }
