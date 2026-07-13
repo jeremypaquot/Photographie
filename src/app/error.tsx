@@ -1,0 +1,2 @@
+"use client";
+export default function ErrorPage({ reset }: { reset: () => void }) { return <div className="page-shell flex min-h-[70vh] flex-col items-center justify-center text-center"><h1 className="font-serif text-6xl">Un imprévu.</h1><p className="mt-4 text-black/55">La page n’a pas pu être affichée.</p><button onClick={reset} className="mt-8 border-b border-black pb-2 text-xs uppercase tracking-widest">Réessayer</button></div>; }

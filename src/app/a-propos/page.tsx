@@ -1,0 +1,3 @@
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "À propos", description: "À propos de Jérémy Paquot, photographe passionné en Côte-d’Or." };
+export default function AboutPage() { return <div className="page-shell grid min-h-[75vh] items-center gap-12 py-20 lg:grid-cols-[.65fr_1.35fr]"><p className="eyebrow self-start pt-5 text-black/45">À propos</p><div><h1 className="balance font-serif text-[clamp(3.6rem,8vw,8rem)] leading-[.9] tracking-tight">S’émerveiller du vivant.</h1><p className="mt-12 max-w-2xl text-xl leading-relaxed text-black/65 md:text-2xl">Jérémy, 26 ans, est photographe passionné depuis plusieurs années, particulièrement par la photographie animalière. Il est installé en Côte-d’Or, en Bourgogne.</p></div></div>; }

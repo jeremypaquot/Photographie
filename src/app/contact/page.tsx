@@ -1,0 +1,3 @@
+import { ContactForm } from "@/components/contact-form";
+export const metadata = { title: "Contact", description: "Contacter Jérémy Paquot pour un projet ou une question." };
+export default function ContactPage() { return <div className="page-shell grid gap-16 py-16 md:py-24 lg:grid-cols-2"><div><p className="eyebrow text-black/45">Écrire</p><h1 className="mt-4 font-serif text-7xl md:text-9xl">Contact</h1><p className="mt-8 max-w-md leading-relaxed text-black/55">Une question, une collaboration ou simplement quelques mots à partager ? Écrivez-moi à l’aide de ce formulaire.</p></div><ContactForm /></div>; }

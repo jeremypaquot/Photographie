@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --header: 76px; color-scheme: light; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #f8f7f3; color: #11110f; text-rendering: optimizeLegibility; }
+::selection { background: #11110f; color: white; }
+a, button, input, textarea, select { outline-offset: 4px; }
+button, a { -webkit-tap-highlight-color: transparent; }
+img { -webkit-user-drag: none; user-select: none; }
+.balance { text-wrap: balance; }
+.eyebrow { font-size: .68rem; letter-spacing: .22em; text-transform: uppercase; font-weight: 600; }
+.page-shell { width: min(100% - 2rem, 88rem); margin-inline: auto; }
+.editorial-grid { columns: 1; column-gap: .75rem; }
+.editorial-grid > * { break-inside: avoid; margin-bottom: .75rem; }
+@media (min-width: 640px) { .editorial-grid { columns: 2; } }
+@media (min-width: 1024px) { .editorial-grid { columns: 3; column-gap: 1rem; } .editorial-grid > * { margin-bottom: 1rem; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}

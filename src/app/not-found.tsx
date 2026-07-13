@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function NotFound() { return <div className="page-shell flex min-h-[70vh] flex-col items-center justify-center text-center"><p className="eyebrow">Erreur 404</p><h1 className="mt-5 font-serif text-7xl">Hors cadre</h1><p className="mt-5 text-black/55">Cette page n’existe pas ou a été déplacée.</p><Link href="/" className="mt-9 border-b border-black pb-2 text-xs uppercase tracking-[.2em]">Retour à l’accueil</Link></div>; }
